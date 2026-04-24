@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - EduSkills</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f0f4f8;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .header-content h1 {
+            font-size: 2rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .tagline {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background: #fff;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        nav ul li {
+            margin-right: 2rem;
+        }
+
+        nav ul li a {
+            display: block;
+            padding: 1rem 0;
+            color: #333;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #667eea;
+        }
+
+        .page-header {
+            background: white;
+            padding: 3rem 20px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+
+        .page-header h2 {
+            font-size: 2.5rem;
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+
+        .page-header p {
+            font-size: 1.1rem;
+            color: #666;
+        }
+
+        .courses-container {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .course-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .course-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem 1.5rem;
+        }
+
+        .course-header h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .course-level {
+            display: inline-block;
+            padding: 0.3rem 0.8rem;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 15px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .course-body {
+            padding: 1.5rem;
+        }
+
+        .course-body p {
+            color: #666;
+            margin-bottom: 1.5rem;
+        }
+
+        .course-meta {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        .course-meta span {
+            display: flex;
+            align-items: center;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 0.8rem;
+            background: #667eea;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #5568d3;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 20px;
+            margin-top: 4rem;
+        }
+
+        @media (max-width: 768px) {
+            .page-header h2 {
+                font-size: 2rem;
+            }
+
+            .courses-container {
+                grid-template-columns: 1fr;
+            }
+
+            nav ul {
+                flex-direction: column;
+            }
+
+            nav ul li {
+                margin-right: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <h1>EduSkills</h1>
+            <p class="tagline">Empowering minds, one course at a time</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="statistics.html">Statistics</a></li>
+        </ul>
+    </nav>
+
+    <section class="page-header">
+        <h2>Our Courses</h2>
+        <p>Choose from our selection of high-quality courses designed to help you succeed</p>
+    </section>
+
+    <div class="courses-container">
+        <div class="course-card">
+            <div class="course-header">
+                <h3>Web Development Fundamentals</h3>
+                <span class="course-level">Beginner</span>
+            </div>
+            <div class="course-body">
+                <p>Learn the foundations of web development including HTML, CSS, and JavaScript. Build responsive
+                    websites from scratch and understand modern web design principles.</p>
+                <div class="course-meta">
+                    <span>⏱️ 8 weeks</span>
+                    <span>👥 2,345 students</span>
+                </div>
+                <a href="#enroll" class="btn">Enroll Now</a>
+            </div>
+        </div>
+
+        <div class="course-card">
+            <div class="course-header">
+                <h3>Python for Data Science</h3>
+                <span class="course-level">Intermediate</span>
+            </div>
+            <div class="course-body">
+                <p>Master Python programming for data analysis and visualization. Learn pandas, NumPy, matplotlib, and
+                    apply statistical methods to real-world datasets.</p>
+                <div class="course-meta">
+                    <span>⏱️ 10 weeks</span>
+                    <span>👥 1,876 students</span>
+                </div>
+                <a href="#enroll" class="btn">Enroll Now</a>
+            </div>
+        </div>
+
+        <div class="course-card">
+            <div class="course-header">
+                <h3>Digital Marketing Mastery</h3>
+                <span class="course-level">Beginner</span>
+            </div>
+            <div class="course-body">
+                <p>Discover the essentials of digital marketing including SEO, social media marketing, email campaigns,
+                    and content strategy to grow your business online.</p>
+                <div class="course-meta">
+                    <span>⏱️ 6 weeks</span>
+                    <span>👥 3,201 students</span>
+                </div>
+                <a href="#enroll" class="btn">Enroll Now</a>
+            </div>
+        </div>
+
+        <div class="course-card">
+            <div class="course-header">
+                <h3>Mobile App Development</h3>
+                <span class="course-level">Advanced</span>
+            </div>
+            <div class="course-body">
+                <p>Build native mobile applications for iOS and Android using React Native. Learn app architecture, API
+                    integration, and deployment to app stores.</p>
+                <div class="course-meta">
+                    <span>⏱️ 12 weeks</span>
+                    <span>👥 987 students</span>
+                </div>
+                <a href="#enroll" class="btn">Enroll Now</a>
+            </div>
+        </div>
+
+        <div class="course-card">
+            <div class="course-header">
+                <h3>UI/UX Design Principles</h3>
+                <span class="course-level">Intermediate</span>
+            </div>
+            <div class="course-body">
+                <p>Create beautiful and functional user interfaces. Study design thinking, user research, prototyping,
+                    and learn industry-standard tools like Figma and Adobe XD.</p>
+                <div class="course-meta">
+                    <span>⏱️ 8 weeks</span>
+                    <span>👥 1,543 students</span>
+                </div>
+                <a href="#enroll" class="btn">Enroll Now</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 EduSkills. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
